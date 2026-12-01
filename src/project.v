@@ -90,8 +90,9 @@ module tt_um_CONTADOR_BASYS2 (
     end
 
     // Salidas del display
-    assign uo_out[6:0] = segmentos;
+    assign uo_out[6:0] = ~segmentos;
     assign uo_out[7]   = 1'b0;
+
 
     // Salida binaria para el DAC
     assign uio_out[3:0] = cuenta;
