@@ -101,7 +101,6 @@ module tt_um_CONTADOR_ASCENDENTE_DESCENDENTE (
     // UIO[3:0] configurados como salidas
     assign uio_oe = 8'b00001111;
 
-    // Señales no utilizadas
     wire _unused;
     assign _unused = &{1'b0, ena, uio_in, ui_in[7:2]};
 
